@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(){var s=location.hostname==="mixanir97.github.io";document.write('<base href="'+(s?"/avtel-systems/":"/")+'">');if(s)document.write('<meta name="robots" content="noindex,nofollow">');})();</script>
 <title>Datenschutzerklärung | AVTEL Systems</title>
 <meta name="description" content="Informationen zum Datenschutz, zur Datenverarbeitung und zu Ihren Rechten bei der Nutzung der Website von AVTEL Systems.">
 <meta name="robots" content="noindex, follow">
@@ -187,15 +188,15 @@ footer{
 <body>
 <!-- NAV -->
 <nav>
-  <a class="logo" href="/avtel-systems/" onclick="scrollTo(0,0)">
+  <a class="logo" href="./">
     <div class="logo-icon">
-      <img src="avtel-systems-white.png" alt="AVTEL Systems">
+      <img src="img/avtel-systems-white.png" alt="AVTEL Systems">
     </div>
     <!--AVTEL <span>Systems</span>-->
   </a>
 
   <div class="mobile-nav-controls">
-    <button type="button" id="langToggle" class="lang-switch" onclick="toggleLang()">EN</button>
+
     <div class="hamburger" id="hamburger" onclick="toggleMenu()">
       <span></span><span></span><span></span>
     </div>
@@ -204,42 +205,42 @@ footer{
   <ul class="nav-links" id="navLinks">
 
   <li>
-    <a href="/avtel-systems/" onclick="closeMenu()" data-lang="de">Startseite</a>
-    <a href="/avtel-systems/" onclick="closeMenu()" data-lang="en">Home</a>
+    <a href="./" onclick="closeMenu()" data-lang="de">Startseite</a>
+    <a href="./" onclick="closeMenu()" data-lang="en">Home</a>
   </li>
 
   <li>
-    <a href="/avtel-systems/leistungen" onclick="closeMenu()" data-lang="de">Leistungen</a>
-    <a href="/avtel-systems/leistungen" onclick="closeMenu()" data-lang="en">Services</a>
+    <a href="bos-objektfunk/funkfeldmessungen/" onclick="closeMenu()" data-lang="de">Funkfeldmessungen</a>
+    <a href="bos-objektfunk/funkfeldmessungen/" onclick="closeMenu()" data-lang="en">Radio measurements</a>
   </li>
 
   <li>
-      <a href="/avtel-systems/wartung" onclick="closeMenu()" data-lang="de" class="active">BOS-Wartung</a>
-      <a href="/avtel-systems/wartung" onclick="closeMenu()" data-lang="en">BOS-Maintenance</a>
+      <a href="bos-objektfunk/wartung/" onclick="closeMenu()" data-lang="de" class="active">BOS-Wartung</a>
+      <a href="bos-objektfunk/wartung/" onclick="closeMenu()" data-lang="en">BOS-Maintenance</a>
   </li>
 
   <li>
-    <a href="/avtel-systems/?scroll=projects" onclick="closeMenu()" data-lang="de">Referenzen</a>
-    <a href="/avtel-systems/?scroll=projects" onclick="closeMenu()" data-lang="en">References</a>
+    <a href="referenzen/" onclick="closeMenu()" data-lang="de">Referenzen</a>
+    <a href="referenzen/" onclick="closeMenu()" data-lang="en">References</a>
   </li>
 
   <li>
-    <a href="/avtel-systems/?scroll=ueber" onclick="closeMenu()" data-lang="de">Über mich</a>
-    <a href="/avtel-systems/?scroll=ueber" onclick="closeMenu()" data-lang="en">About me</a>
+    <a href="ueber-mich/" onclick="closeMenu()" data-lang="de">Über mich</a>
+    <a href="ueber-mich/" onclick="closeMenu()" data-lang="en">About me</a>
   </li>
 
   <li>
-    <a href="/avtel-systems/?scroll=quali" onclick="closeMenu()" data-lang="de">Qualifikationen</a>
-    <a href="/avtel-systems/?scroll=quali" onclick="closeMenu()" data-lang="en">Qualifications</a>
+    <a href="projektunterstuetzung/" onclick="closeMenu()" data-lang="de">Projektunterstützung</a>
+    <a href="projektunterstuetzung/" onclick="closeMenu()" data-lang="en">Project support</a>
   </li>
 
   <li>
-    <button type="button" id="langToggleFull" class="lang-switch-full" onclick="toggleLang()">EN</button>
+
   </li>
 
   <li>
-    <a href="/avtel-systems/?scroll=contact" onclick="closeMenu()" class="nav-cta" data-lang="de">Kontakt</a>
-    <a href="/avtel-systems/?scroll=contact" onclick="closeMenu()" class="nav-cta" data-lang="en">Contact</a>
+    <a href="kontakt/" onclick="closeMenu()" class="nav-cta" data-lang="de">Kontakt</a>
+    <a href="kontakt/" onclick="closeMenu()" class="nav-cta" data-lang="en">Contact</a>
   </li>
 
 </ul>
@@ -440,7 +441,7 @@ function toggleLang() {
   setLang(currentLang === 'de' ? 'en' : 'de');
 }
 // init
-setLang(localStorage.getItem('avtel-lang') || 'de');
+setLang('de');
 
 /* ── MOBILE MENU ── */
 function toggleMenu(){

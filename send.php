@@ -9,9 +9,16 @@ require __DIR__ . '/PHPMailer/src/SMTP.php';
 
 header('Content-Type: text/plain; charset=utf-8');
 
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+    header('Allow: POST');
+    http_response_code(405);
+    die("Method not allowed.");
+}
+
 function loadEnv($path) {
     if (!file_exists($path)) {
-        die("Ошибка: .env не найден по пути $path");
+        http_response_code(500);
+        die("E-Mail-Dienst momentan nicht verfügbar.");
     }
 
     $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
@@ -44,19 +51,13 @@ $pass   = $_ENV['SMTP_PASS'] ?? '';
 $secure = $_ENV['SMTP_SECURE'] ?? '';
 $mailTo = $_ENV['MAIL_TO'] ?? '';
 
-echo "Host: " . htmlspecialchars($host) . "<br>";
-echo "Username: " . htmlspecialchars($user) . "<br>";
-echo "Secure: " . htmlspecialchars($secure) . "<br>";
-echo "Port: " . htmlspecialchars($port) . "<br><br>";
-
 if (!$host || !$port || !$user || !$pass || !$secure || !$mailTo) {
-    die("Error with .env");
+    http_response_code(500);
+    die("E-Mail-Dienst momentan nicht verfügbar.");
 }
 
 $mail = new PHPMailer(true);
 try {
-    $mail->SMTPDebug = 2;
-    $mail->Debugoutput = 'html';
     $mail->CharSet = 'UTF-8';
     $mail->Encoding = 'base64';
     // SMTP
@@ -71,12 +72,25 @@ try {
     $mail->setFrom($_ENV['SMTP_USER'], 'Website');
     $mail->addAddress($_ENV['MAIL_TO']);
 
-    $name = $_POST['name'] ?? '';
-    $company = $_POST['company'] ?? '';
-    $email = $_POST['email'] ?? '';
-    $phone = $_POST['phone'] ?? '';
-    $location = $_POST['location'] ?? '';
-    $message = $_POST['message'] ?? '';
+    foreach ($_POST as $value) {
+        if (!is_string($value)) {
+            http_response_code(400);
+            die("Ungültige Eingabe.");
+        }
+    }
+
+    $name = trim($_POST['name'] ?? '');
+    $company = trim($_POST['company'] ?? '');
+    $email = trim($_POST['email'] ?? '');
+    $phone = trim($_POST['phone'] ?? '');
+    $location = trim($_POST['location'] ?? '');
+    $service = trim($_POST['service'] ?? '');
+    $message = trim($_POST['message'] ?? '');
+
+    if ($name === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || $message === '') {
+        http_response_code(400);
+        die("Bitte geben Sie Name, eine gültige E-Mail-Adresse und eine Nachricht an.");
+    }
 
     $mail->addReplyTo($email, $name);
 
@@ -88,11 +102,14 @@ try {
         "Email: $email\n" .
         "Telefon: $phone\n" .
         "Standort: $location\n\n" .
+        "Gewünschte Leistung: $service\n\n" .
         "Nachricht:\n$message";
 
     $mail->send();
 
     echo "E-Mail gesendet!";
 } catch (Exception $e) {
-    echo "Fehler: " . $mail->ErrorInfo;
+    error_log('Contact email failed: ' . $mail->ErrorInfo);
+    http_response_code(500);
+    echo "Anfrage konnte nicht gesendet werden.";
 }

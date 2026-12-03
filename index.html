@@ -3,21 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(){var s=location.hostname==="mixanir97.github.io";document.write('<base href="'+(s?"/avtel-systems/":"/")+'">');if(s)document.write('<meta name="robots" content="noindex,nofollow">');})();</script>
 <title>BOS-Objektfunk & HF-Messtechnik München | AVTEL Systems</title>
 <meta name="description" content="AVTEL Systems führt BOS-Funkfeldmessungen, HF-Messtechnik und Wartung von Objektfunkanlagen durch. Deutschlandweit tätig – mit Sitz in München.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://avtel-systems.de/">
+<link rel="alternate" hreflang="de" href="https://avtel-systems.de/">
+<link rel="alternate" hreflang="x-default" href="https://avtel-systems.de/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="AVTEL Systems">
 <meta property="og:title" content="BOS-Objektfunk & HF-Messtechnik München | AVTEL Systems">
 <meta property="og:description" content="Funkfeldmessungen, technische Bewertung und Wartung für BOS-Objektfunkanlagen sowie Mobilfunk- und HF-Systeme.">
 <meta property="og:url" content="https://avtel-systems.de/">
-  <meta property="og:image" content="https://avtel-systems.de/New_hero_img.png">
+  <meta property="og:image" content="https://avtel-systems.de/img/New_hero_img.png">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://avtel-systems.de/#organization","name":"AVTEL Systems","description":"Technische Messungen, Planung und Wartung für BOS-Objektfunkanlagen sowie Mobilfunk- und HF-Systeme.","url":"https://avtel-systems.de/","telephone":"+491777726649","email":"aleksei.shcherbakov@avtel-systems.de","image":"https://avtel-systems.de/avtel-systems.png","address":{"@type":"PostalAddress","streetAddress":"Marianne-Hoppe-Str. 24","postalCode":"81249","addressLocality":"München","addressCountry":"DE"},"areaServed":{"@type":"Country","name":"Deutschland"}}
+{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://avtel-systems.de/#organization","name":"AVTEL Systems","description":"Technische Messungen, Planung und Wartung für BOS-Objektfunkanlagen sowie Mobilfunk- und HF-Systeme.","url":"https://avtel-systems.de/","telephone":"+491777726649","email":"aleksei.shcherbakov@avtel-systems.de","image":"https://avtel-systems.de/img/avtel-systems.png","address":{"@type":"PostalAddress","streetAddress":"Marianne-Hoppe-Str. 24","postalCode":"81249","addressLocality":"München","addressCountry":"DE"},"areaServed":{"@type":"Country","name":"Deutschland"}}
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -107,6 +111,7 @@ nav{
   transition:color .2s;padding:4px 0;
 }
 .nav-links a:hover{color:#fff}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
 .nav-links .nav-cta{
   background:var(--accent);color:#fff !important;
   padding:8px 18px;border-radius:8px;font-weight:600;
@@ -114,7 +119,7 @@ nav{
   max-height: 40px;
 }
 .nav-links .nav-cta:hover{background:var(--accent2)}
-.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;border:0;background:transparent}
 .hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
 .mobile-nav-controls{display:none;gap:12px;align-items:center}
 
@@ -188,7 +193,7 @@ nav{
   border:none;cursor:pointer;
   transition:background .2s,transform .15s;
 }
-.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-primary:hover{background:var(--accent2);color:#fff;transform:translateY(-1px)}
 .btn-ghost{
   display:inline-flex;align-items:center;gap:8px;
   background:transparent;color:rgba(255,255,255,.85);
@@ -291,7 +296,7 @@ nav{
 .services-header{margin-bottom:50px}
 .services-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:22px;
 }
 .srv-card{
@@ -348,7 +353,10 @@ nav{
   position:relative;border:1px solid var(--gray200);
   max-width:500px;
 }
-.proj-thumb svg{width:55%;height:55%;opacity:.35}
+.proj-thumb svg{
+  display:block;width:100%;max-width:500px;height:auto;
+  aspect-ratio:3/4;opacity:1;
+}
 .proj-body{padding:22px}
 .proj-tag{font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#6db3f7;margin-bottom:8px}
 .proj-body h3{font-size:1.4rem;color:#fff;margin-bottom:6px}
@@ -357,7 +365,7 @@ nav{
 /* ── FÜR WEN ── */
 .fuerwen{padding:90px 5%;background:var(--white)}
 .fuerwen-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
   gap:18px;margin-top:48px;
 }
 .fw-card{
@@ -367,9 +375,11 @@ nav{
   transition:border-color .2s;
 }
 .fw-card:hover{border-color:var(--accent)}
-.fw-icon{font-size:1.8rem}
+.fw-card-heading{display:flex;align-items:center;gap:12px}
+.fw-icon{flex:0 0 auto;font-size:1.8rem;line-height:1}
 .fw-card h3{font-size:1.2rem;font-weight:600;color:var(--navy)}
 .fw-card p{font-size:1rem;color:var(--gray600);line-height:1.7}
+@media(max-width:640px){.services-grid,.fuerwen-grid{grid-template-columns:1fr}}
 
 /* ── ÜBER MICH ── */
 .ueber{
@@ -529,7 +539,7 @@ nav{
   padding:14px;margin-top:4px;
   transition:background .2s,transform .15s;
 }
-.form-submit:hover{background:var(--accent2);transform:translateY(-1px)}
+.form-submit:hover{background:var(--accent2);color:#fff;transform:translateY(-1px)}
 .form-submit:disabled{opacity:.55;cursor:not-allowed;transform:none}
 .form-note{font-size:.9rem;color:rgba(255,255,255,.3);margin-top:12px;text-align:center}
 .form-error{display:none;color:#f87171;font-size:1rem;margin-top:10px;padding:10px 14px;background:rgba(248,113,113,.08);border-radius:8px}
@@ -557,7 +567,7 @@ footer{
 .footer-links{display:flex;gap:20px}
 .footer-links a{font-size:1rem;color:var(--gray400);transition:color .2s}
 .footer-links a:hover{color:#fff}
-.footer-copy{font-size:1rem;color:var(--gray400)}
+.footer-copy{margin:4px 0 0;font-size:.9rem;color:var(--gray400)}
 
 /* ── SCROLLED SECTIONS ── */
 .scroll-section{opacity:0;transform:translateY(24px);transition:opacity .55s,transform .55s;border-top:1px solid rgba(26,111,196,0.1);}
@@ -567,67 +577,13 @@ footer{
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <a class="logo" href="/avtel-systems/" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">
-    <div class="logo-icon">
-      <img src="avtel-systems-white.png" alt="AVTEL Systems">
-    </div>
-  </a>
-
-  <div class="mobile-nav-controls">
-    <button type="button" id="langToggle" class="lang-switch" onclick="toggleLang()">EN</button>
-    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-      <span></span><span></span><span></span>
-    </div>
-  </div>
-
-  <ul class="nav-links" id="navLinks">
-    <li>
-      <a href="/avtel-systems/" onclick="scrollToSection('hero'); closeMenu(); return false;" data-lang="de" class="active">Startseite</a>
-      <a href="/avtel-systems/" onclick="scrollToSection('hero'); closeMenu(); return false;" data-lang="en">Home</a>
-    </li>
-
-    <li>
-      <a href="/avtel-systems/leistungen" onclick="closeMenu()" data-lang="de" class="active">Leistungen</a>
-      <a href="/avtel-systems/leistungen" onclick="closeMenu()" data-lang="en">Services</a>
-    </li>
-
-    <li>
-      <a href="/avtel-systems/wartung" onclick="closeMenu()" data-lang="de" class="active">BOS-Wartung</a>
-      <a href="/avtel-systems/wartung" onclick="closeMenu()" data-lang="en">BOS-Maintenance</a>
-    </li>
-
-    <li>
-      <a href="#" onclick="scrollToSection('projects'); closeMenu(); return false;" data-lang="de" class="active">Referenzen</a>
-      <a href="#" onclick="scrollToSection('projects'); closeMenu(); return false;" data-lang="en">References</a>
-    </li>
-
-    <li>
-      <a href="#" onclick="scrollToSection('fuerwen'); closeMenu(); return false;" data-lang="de" class="active">Für wen</a>
-      <a href="#" onclick="scrollToSection('fuerwen'); closeMenu(); return false;" data-lang="en">For whom</a>
-    </li>
-
-    <li>
-      <a href="#" onclick="scrollToSection('ueber'); closeMenu(); return false;" data-lang="de" class="active">Über mich</a>
-      <a href="#" onclick="scrollToSection('ueber'); closeMenu(); return false;" data-lang="en">About me</a>
-    </li>
-
-    <li>
-      <a href="#" onclick="scrollToSection('quali'); closeMenu(); return false;" data-lang="de" class="active">Qualifikationen</a>
-      <a href="#" onclick="scrollToSection('quali'); closeMenu(); return false;" data-lang="en">Qualifications</a>
-    </li>
-
-    <li>
-      <button type="button" id="langToggleFull" class="lang-switch-full" onclick="toggleLang()">EN</button>
-    </li>
-
-    <li>
-      <a href="#" onclick="scrollToSection('contact'); closeMenu(); return false;" class="nav-cta" data-lang="de">Kontakt</a>
-      <a href="#" onclick="scrollToSection('contact'); closeMenu(); return false;" class="nav-cta" data-lang="en">Contact</a>
-    </li>
-  </ul>
-</nav>
+<header class="site-header">
+  <a class="site-logo" href="./" aria-label="AVTEL Systems – Startseite"><img src="img/avtel-systems-white.png" alt="AVTEL Systems"></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menü</button>
+  <nav class="site-nav" id="primary-navigation" aria-label="Hauptnavigation">
+    <a href="bos-objektfunk/">BOS-Objektfunk</a><a href="mobilfunk/">Mobilfunk &amp; HF</a><a href="projektunterstuetzung/">Projektunterstützung</a><a href="referenzen/">Referenzen</a><a href="ueber-mich/">Über mich</a><a href="objektbegehungen/">Objektbegehungen</a><a class="site-nav-cta" href="kontakt/">Kontakt</a>
+  </nav>
+</header>
 <main>
 
 <!-- ══════════════════════════════════════
@@ -650,15 +606,14 @@ footer{
       <span data-lang="en">THROUGHOUT GERMANY</span>
     </div>
 
-    <h1 data-lang="de" class="active">BOS-Objektfunk und Mobilfunk – Funkfeldmessungen & HF-Messtechnik</h1>
-    <h1 data-lang="en">BOS In-Building Radio and Mobile Networks – Radio Coverage Measurements & RF Testing</h1>
+    <h1><span data-lang="de" class="active">BOS-Objektfunk, Mobilfunk &amp; HF-Messtechnik in ganz Deutschland</span><span data-lang="en">BOS In-Building Radio, Mobile Networks &amp; RF Testing Across Germany</span></h1>
 
     <p class="hero-sub" data-lang="de" class="active">Messungen, technische Bewertung und HF-Analyse für BOS-Gebäudefunkanlagen sowie Mobilfunk- und Inhouse-Antennensysteme.</p>
     <p class="hero-sub" data-lang="en">Measurement services, technical assessments, and RF analysis for BOS in-building radio systems, mobile network installations, and indoor antenna systems.</p>
 
     <div class="hero-btns">
-      <a href="#" onclick="scrollToSection('contact'); closeMenu(); return false;" class="btn-primary">👉 <span data-lang="de" class="active">Anfrage senden</span><span data-lang="en">Send inquiry</span></a>
-      <a href="#" onclick="scrollToSection('services'); closeMenu(); return false;" class="btn-ghost">👉 <span data-lang="de" class="active">Leistungen ansehen</span><span data-lang="en">View services</span></a>
+      <a href="#" onclick="scrollToSection('contact'); closeMenu(); return false;" class="btn-primary"><span data-lang="de" class="active">Anfrage senden</span><span data-lang="en">Send inquiry</span></a>
+      <a href="#" onclick="scrollToSection('services'); closeMenu(); return false;" class="btn-ghost"><span data-lang="de" class="active">Leistungen ansehen</span><span data-lang="en">View services</span></a>
     </div>
 
     <div class="hero-checks">
@@ -675,7 +630,7 @@ footer{
     </div>
   </div>
 
-  <img src="New_hero_img.png" class="hero-visual" alt="Illustration eines Funkmess- und Antennensystems">
+  <img src="img/New_hero_img.png" class="hero-visual" alt="Illustration eines Funkmess- und Antennensystems">
 </section>
 
 <!-- ══════════════════════════════════════
@@ -700,7 +655,7 @@ footer{
     <p data-lang="en">Technical site inspections, project coordination, and maintenance of BOS in-building radio systems. Over 30 years of hands-on experience in radio and communications engineering. Based in Munich, operating throughout Germany.</p>
   </div>
   <div class="about-photo">
-    <img src="me_with_tool.jpg" class="about-photo-img" alt="Aleksei Shcherbakov bei technischen Funkmessungen">
+    <img src="img/me_with_tool.jpg" class="about-photo-img" alt="Aleksei Shcherbakov bei technischen Funkmessungen">
     
   </div>
 </section>
@@ -726,6 +681,7 @@ footer{
       <h3 data-lang="en">Radio Field Measurements</h3>
       <p data-lang="de" class="active">Durchführung von Funkfeldmessungen in Gebäuden, einschließlich Erforderlichkeitsmessung, Gebäudemessung und Abnahmemessung (TMO/DMO) als Grundlage für Planung und Nachrüstung.</p>
       <p data-lang="en">Carrying out radio field measurements in buildings, including necessity measurement, building measurement and acceptance measurement (TMO/DMO) as a basis for planning and retrofitting.</p>
+      <a class="srv-card-cta" href="bos-objektfunk/funkfeldmessungen/"><span data-lang="de" class="active">BOS-Messungen ansehen</span><span data-lang="en">Explore BOS measurements</span><span aria-hidden="true">→</span></a>
     </div>
 
     <!-- Card 2 -->
@@ -737,6 +693,7 @@ footer{
       <h3 data-lang="en">BOS In-Building Radio Planning</h3>
       <p data-lang="de" class="active">Planung von Inhouse-Funklösungen für BOS-Anwendungen (TETRA) unter Berücksichtigung baulicher Gegebenheiten und technischer Anforderungen. Simulation und Auslegung der Funkversorgung mit spezialisierter Planungssoftware (z. B. iBwave) als Grundlage für eine zuverlässige und normgerechte Umsetzung.</p>
       <p data-lang="en">Planning of in-house radio solutions for BOS applications (TETRA) taking into account structural conditions and technical requirements. Simulation and design of radio coverage with specialised planning software (e.g. iBwave) as the basis for reliable, standards-compliant implementation.</p>
+      <a class="srv-card-cta" href="bos-objektfunk/planung/"><span data-lang="de" class="active">Planungsablauf ansehen</span><span data-lang="en">Explore the planning process</span><span aria-hidden="true">→</span></a>
     </div>
 
     <!-- Card 3 -->
@@ -760,10 +717,11 @@ footer{
       <p data-lang="en">Conducting DTF, Return Loss, VSWR, and PIM measurements on mobile network installations and indoor antenna systems.</p>
       <p data-lang="de" class="active">Fehlerlokalisierung an HF-Kabeln, Steckverbindungen und passiven Verteilnetzen sowie technische Bewertung und Messdokumentation.</p>
       <p data-lang="en">Fault localization in RF cables, connectors, and passive distribution networks, as well as technical assessments and measurement documentation.</p>
+      <a class="srv-card-cta" href="mobilfunk/"><span data-lang="de" class="active">HF-Messleistungen ansehen</span><span data-lang="en">Explore RF testing</span><span aria-hidden="true">→</span></a>
     </div>
 
     <!-- Card 5 -->
-    <a class="srv-card srv-card-link" href="\projektablauf">
+    <a class="srv-card srv-card-link" href="objektbegehungen/">
       <div class="srv-icon">
         <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
       </div>
@@ -779,7 +737,7 @@ footer{
     </a>
 
     <!-- Card 6 -->
-    <a class="srv-card srv-card-link" href="/avtel-systems/wartung">
+    <a class="srv-card srv-card-link" href="bos-objektfunk/wartung/">
       <div class="srv-icon">
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M3 21h13V9L8 6 3 9v12Z"/>
@@ -817,7 +775,7 @@ footer{
   <div class="projects-grid">
     <div class="proj-card">
       <div class="proj-thumb">
-        <img src="References_1.jpg" class="photo-img" alt="BOS-Objektfunkprojekt in München">
+        <img src="img/References_1.jpg" class="photo-img" alt="BOS-Objektfunkprojekt in München">
       </div>
       <div class="proj-body">
         <div class="proj-tag" data-lang="de" class="active">BOS-Objektfunk – Neubau Denisstraße, München</div>
@@ -831,7 +789,7 @@ footer{
 
     <div class="proj-card">
       <div class="proj-thumb">
-        <img src="References_2.jpg" class="photo-img" alt="Technische Referenz eines BOS-Objektfunksystems">
+        <img src="img/References_2.jpg" class="photo-img" alt="Technische Referenz eines BOS-Objektfunksystems">
       </div>
       <div class="proj-body">
         <div class="proj-tag" data-lang="de" class="active">Mobilfunkanlage – Stadion, Leverkusen</div>
@@ -847,7 +805,14 @@ footer{
 
     <div class="proj-card">
       <div class="proj-thumb">
-        <img src="References_3.png" class="photo-img" alt="Messung und Prüfung einer BOS-Objektfunkanlage">
+        <svg viewBox="0 0 200 120" fill="none">
+          <rect x="20" y="20" width="160" height="80" rx="4" stroke="rgba(109,179,247,.4)" stroke-width="1.5"/>
+          <line x1="20" y1="44" x2="180" y2="44" stroke="rgba(255,255,255,.1)"/>
+          <rect x="32" y="54" width="40" height="8" rx="1" fill="rgba(109,179,247,.2)"/>
+          <rect x="80" y="54" width="30" height="8" rx="1" fill="rgba(109,179,247,.15)"/>
+          <path d="M130 60 Q145 40 160 60" stroke="rgba(109,179,247,.5)" stroke-width="1.5" fill="none"/>
+          <circle cx="145" cy="40" r="4" fill="rgba(109,179,247,.7)"/>
+        </svg>
       </div>
       <div class="proj-body">
         <div class="proj-tag" data-lang="de" class="active">Mobilfunk-Inhouse-Anlage – Bad Friedrichshall</div>
@@ -873,52 +838,13 @@ footer{
   <h2 class="section-title" data-lang="en">Who are my services for?</h2>
   <p class="section-sub" data-lang="de" class="active">AVTEL Systems führt Messungen, technische Objektbegehungen, Planungs- und Wartungsarbeiten für Auftraggeber aus den Bereichen BOS-Objektfunk, Mobilfunk und Gebäudetechnik durch.</p>
   <p class="section-sub" data-lang="en">AVTEL Systems conducts measurements, technical site inspections, planning, and maintenance work for clients in the fields of BOS indoor radio, mobile networks, and building technology.</p>
-
-
-Planungsbüros & Ingenieurbüros
-
-Errichter & Systemintegratoren
-
-Facility Manager & Gebäudebetreiber
-
-Mobilfunk-Integratoren & Generalunternehmer
-
-Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige Vor-Ort-Termine nach Vereinbarung.
-
-
   <div class="fuerwen-grid">
-    <div class="fw-card">
-      <div class="fw-icon">🏛️</div>
-      <h3 data-lang="de" class="active">Behörden & öffentliche Auftraggeber</h3>
-      <h3 data-lang="en">Authorities & public clients</h3>
-      <p data-lang="de" class="active">Funkfeldmessungen und technische Bewertung der BOS-Funkversorgung in öffentlichen Gebäuden, Feuerwehr-, Polizei- und Rettungsdienststandorten.</p>
-      <p data-lang="en">Radio coverage measurements and technical assessments of BOS radio coverage in public buildings, fire stations, police facilities, and emergency services locations.</p>
-    </div>
-    <div class="fw-card">
-      <div class="fw-icon">🏗️</div>
-      <h3 data-lang="de" class="active">Bauherren & Projektentwickler</h3>
-      <h3 data-lang="en">Developers & project owners</h3>
-      <p data-lang="de" class="active">BOS-Erforderlichkeitsmessungen, technische Objektbegehungen und Bewertung der Funkversorgung bei Neubauten, Erweiterungen und Modernisierungen.</p>
-      <p data-lang="en">BOS radio coverage requirement assessments, technical site inspections, and evaluation of radio coverage for new buildings, extensions, and modernization projects.</p>
-    </div>
-    <div class="fw-card">
-      <div class="fw-icon">📐</div>
-      <h3 data-lang="de" class="active">Planungsbüros & Ingenieurbüros</h3>
-      <h3 data-lang="en">Planning & engineering offices</h3>
-      <p data-lang="de" class="active">Eigenständige Durchführung von Funkfeldmessungen, technischen Bestandsaufnahmen und HF-Analysen einschließlich Messberichten als Grundlage für die weitere Fachplanung.</p>
-      <p data-lang="en">Independent execution of radio coverage measurements, technical surveys of existing installations, and RF analyses, including measurement reports to support further specialist planning.</p>
-    </div>
-    <div class="fw-card">
-      <div class="fw-icon">🔧</div>
-      <h3 data-lang="de" class="active">Errichter & Systemintegratoren</h3>
-      <h3 data-lang="en">Installation Companies & System Integrators</h3>
-      <p data-lang="de" class="active">Übernahme abgegrenzter Leistungspakete als Nachunternehmer: Funkfeldmessungen, HF-Prüfungen, Fehlerdiagnose, technische Dokumentation sowie Tätigkeiten bei Inbetriebnahme und Abnahme.</p>
-      <p data-lang="en">Execution of defined work packages as a subcontractor: radio coverage measurements, RF testing, fault diagnosis, technical documentation, and support during commissioning and acceptance testing.</p>
-    </div>
-    <a class="fw-card" href="/avtel-systems/wartung">
-      <div class="fw-icon">🏢</div>
-      <h3 data-lang="de" class="active">Facility Manager & Gebäudebetreiber</h3>
-      <h3 data-lang="en">Facility Managers & Building Operators</h3>
+    <a class="fw-card" href="bos-objektfunk/wartung/">
+      <div class="fw-card-heading">
+        <div class="fw-icon">🏢</div>
+        <h3 data-lang="de" class="active">Facility Manager & Gebäudebetreiber</h3>
+        <h3 data-lang="en">Facility Managers & Building Operators</h3>
+      </div>
       <p data-lang="de" class="active">Regelmäßige Wartung von BOS-Objektfunkanlagen, technische Zustandsprüfungen, Fehlersuche und Nachmessungen an bestehenden Funk- und Antennensystemen.</p>
       <p data-lang="en">Regular maintenance of BOS in-building radio systems, technical condition assessments, fault diagnosis, and follow-up measurements on existing radio and antenna systems.</p>
       <span class="srv-card-cta">
@@ -928,16 +854,56 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
       </span>
     </a>
     <div class="fw-card">
-      <div class="fw-icon">📱</div>
-      <h3 data-lang="de" class="active">Mobilfunk-Integratoren & Generalunternehmer</h3>
-      <h3 data-lang="en">Mobile Network Integrators & General Contractors</h3>
+      <div class="fw-card-heading">
+        <div class="fw-icon">🏛️</div>
+        <h3 data-lang="de" class="active">Behörden & öffentliche Auftraggeber</h3>
+        <h3 data-lang="en">Authorities & public clients</h3>
+      </div>
+      <p data-lang="de" class="active">Funkfeldmessungen und technische Bewertung der BOS-Funkversorgung in öffentlichen Gebäuden, Feuerwehr-, Polizei- und Rettungsdienststandorten.</p>
+      <p data-lang="en">Radio coverage measurements and technical assessments of BOS radio coverage in public buildings, fire stations, police facilities, and emergency services locations.</p>
+    </div>
+    <div class="fw-card">
+      <div class="fw-card-heading">
+        <div class="fw-icon">🏗️</div>
+        <h3 data-lang="de" class="active">Bauherren & Projektentwickler</h3>
+        <h3 data-lang="en">Developers & project owners</h3>
+      </div>
+      <p data-lang="de" class="active">BOS-Erforderlichkeitsmessungen, technische Objektbegehungen und Bewertung der Funkversorgung bei Neubauten, Erweiterungen und Modernisierungen.</p>
+      <p data-lang="en">BOS radio coverage requirement assessments, technical site inspections, and evaluation of radio coverage for new buildings, extensions, and modernization projects.</p>
+    </div>
+    <div class="fw-card">
+      <div class="fw-card-heading">
+        <div class="fw-icon">📐</div>
+        <h3 data-lang="de" class="active">Planungsbüros & Ingenieurbüros</h3>
+        <h3 data-lang="en">Planning & engineering offices</h3>
+      </div>
+      <p data-lang="de" class="active">Eigenständige Durchführung von Funkfeldmessungen, technischen Bestandsaufnahmen und HF-Analysen einschließlich Messberichten als Grundlage für die weitere Fachplanung.</p>
+      <p data-lang="en">Independent execution of radio coverage measurements, technical surveys of existing installations, and RF analyses, including measurement reports to support further specialist planning.</p>
+    </div>
+    <div class="fw-card">
+      <div class="fw-card-heading">
+        <div class="fw-icon">🔧</div>
+        <h3 data-lang="de" class="active">Errichter & Systemintegratoren</h3>
+        <h3 data-lang="en">Installation Companies & System Integrators</h3>
+      </div>
+      <p data-lang="de" class="active">Übernahme abgegrenzter Leistungspakete als Nachunternehmer: Funkfeldmessungen, HF-Prüfungen, Fehlerdiagnose, technische Dokumentation sowie Tätigkeiten bei Inbetriebnahme und Abnahme.</p>
+      <p data-lang="en">Execution of defined work packages as a subcontractor: radio coverage measurements, RF testing, fault diagnosis, technical documentation, and support during commissioning and acceptance testing.</p>
+    </div>
+    <div class="fw-card">
+      <div class="fw-card-heading">
+        <div class="fw-icon">📱</div>
+        <h3 data-lang="de" class="active">Mobilfunk-Integratoren & Generalunternehmer</h3>
+        <h3 data-lang="en">Mobile Network Integrators & General Contractors</h3>
+      </div>
       <p data-lang="de" class="active">DTF-, Return-Loss-, VSWR- und PIM-Messungen an Mobilfunk- und Inhouse-Antennensystemen. Technische Objektbegehungen, Fehlerlokalisierung und Qualitätssicherung bei Ausbau und Modernisierung.</p>
       <p data-lang="en">DTF, Return Loss, VSWR, and PIM measurements on mobile network and indoor antenna systems. Technical site inspections, fault localization, and quality assurance for network expansion and modernization projects.</p>
     </div>
     <div class="fw-card">
-      <div class="fw-icon">📍</div>
-      <h3 data-lang="de" class="active">Einsatzgebiet</h3>
-      <h3 data-lang="en">Service Area</h3>
+      <div class="fw-card-heading">
+        <div class="fw-icon">📍</div>
+        <h3 data-lang="de" class="active">Einsatzgebiet</h3>
+        <h3 data-lang="en">Service Area</h3>
+      </div>
       <p data-lang="de" class="active">· Standort München ·</p>
       <p data-lang="en">· Based in Munich ·</p>
       <p data-lang="de" class="active">· Bayern und deutschlandweit ·</p>
@@ -953,7 +919,7 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
 ══════════════════════════════════════ -->
 <section class="ueber scroll-section" id="ueber">
   <div class="ueber-photo">
-    <img src="Über mich.jpg" class="ueber-photo-img" alt="Aleksei Shcherbakov, Ingenieur für Nachrichtentechnik">
+    <img src="img/Über mich.jpg" class="ueber-photo-img" alt="Aleksei Shcherbakov, Ingenieur für Nachrichtentechnik">
     <svg viewBox="0 0 180 220" fill="none" display="none">
       <circle cx="90" cy="72" r="38" fill="#1a6fc4" opacity=".22"/>
       <rect x="58" y="112" width="64" height="80" rx="10" fill="#1a6fc4" opacity=".15"/>
@@ -1171,10 +1137,10 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
 <section class="contact-section scroll-section" id="contact">
   <div class="section-eyebrow" data-lang="de" class="active">Kontakt</div>
   <div class="section-eyebrow" data-lang="en">Contact</div>
-  <h2 class="section-title" data-lang="de" class="active">👉 Kontakt</h2>
-  <h2 class="section-title" data-lang="en">👉 Contact</h2>
-  <p class="section-sub" data-lang="de" class="active">Haben Sie Fragen oder benötigen Sie Unterstützung bei Ihrem Projekt? Senden Sie eine Anfrage – ich melde mich kurzfristig bei Ihnen zurück.<br><br>⚡ Rückmeldung in der Regel innerhalb von 24 Stunden · Kurzfristige Vor-Ort-Termine in Bayern und deutschlandweit möglich</p>
-  <p class="section-sub" data-lang="en">Do you have questions or need support for your project? Send an enquiry – I will get back to you promptly.<br><br>⚡ Response usually within 24 hours · Short-notice on-site appointments available in Bavaria and throughout Germany.</p>
+  <h2 class="section-title" data-lang="de" class="active">Kontakt</h2>
+  <h2 class="section-title" data-lang="en">Contact</h2>
+  <p class="section-sub" data-lang="de" class="active">Haben Sie Fragen oder benötigen Sie Unterstützung bei Ihrem Projekt? Senden Sie eine Anfrage – ich melde mich kurzfristig bei Ihnen zurück.<br><br>Rückmeldung in der Regel innerhalb von 24 Stunden · Kurzfristige Vor-Ort-Termine in Bayern und deutschlandweit möglich</p>
+  <p class="section-sub" data-lang="en">Do you have questions or need support for your project? Send an enquiry – I will get back to you promptly.<br><br>Response usually within 24 hours · Short-notice on-site appointments available in Bavaria and throughout Germany.</p>
 
   <div class="contact-inner">
     <div class="contact-details">
@@ -1195,7 +1161,7 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
         </div>
         <div>
           <div class="c-label">E-Mail</div>
-          <div class="c-val">aleksei.shcherbakov@avtel-systems.de</div>
+          <div class="c-val"><a href="mailto:aleksei.shcherbakov@avtel-systems.de" data-conversion="email-click">aleksei.shcherbakov@avtel-systems.de</a></div>
         </div>
       </div>
       <div class="c-detail">
@@ -1205,7 +1171,7 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
         <div>
           <div class="c-label" data-lang="de" class="active">Telefonnummer</div>
           <div class="c-label" data-lang="en">Phone Number</div>
-          <div class="c-val">+491777726649</div>
+          <div class="c-val"><a href="tel:+491777726649" data-conversion="phone-click">+49 177 7726649</a></div>
         </div>
       </div>
       <div class="c-detail">
@@ -1237,38 +1203,46 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
       <div id="formArea">
         <div class="form-grid">
           <div class="f-group">
-            <label data-lang="de" class="active">Name *</label>
-            <label data-lang="en">Name *</label>
-            <input type="text" id="fname" name="name" placeholder="Aleksei Shcherbakov">
+            <label data-lang="de" class="active" for="fname">Name *</label>
+            <label data-lang="en" for="fname">Name *</label>
+            <input type="text" id="fname" name="name" autocomplete="name" placeholder="Aleksei Shcherbakov" required>
           </div>
           <div class="f-group">
-            <label data-lang="de" class="active">Firma</label>
-            <label data-lang="en">Company</label>
-            <input type="text" id="ffirma" name="company" placeholder="Musterfirma GmbH">
+            <label data-lang="de" class="active" for="ffirma">Firma</label>
+            <label data-lang="en" for="ffirma">Company</label>
+            <input type="text" id="ffirma" name="company" autocomplete="organization" placeholder="Musterfirma GmbH">
           </div>
         </div>
         <div class="form-grid">
           <div class="f-group">
-            <label>E-Mail *</label>
-            <input type="email" id="femail" name="email" placeholder="name@firma.de">
+            <label for="femail">E-Mail *</label>
+            <input type="email" id="femail" name="email" autocomplete="email" placeholder="name@firma.de" required>
           </div>
           <div class="f-group">
-            <label data-lang="de" class="active">Telefon (optional)</label>
-            <label data-lang="en">Phone (optional)</label>
-            <input type="tel" id="ftel" name="phone" placeholder="+49 …">
+            <label data-lang="de" class="active" for="ftel">Telefon (optional)</label>
+            <label data-lang="en" for="ftel">Phone (optional)</label>
+            <input type="tel" id="ftel" name="phone" autocomplete="tel" placeholder="+49 …">
           </div>
         </div>
         <div class="f-group">
-          <label data-lang="de" class="active">Projektstandort</label>
-          <label data-lang="en">Project location</label>
-          <input type="text" id="fstandort" name="location" placeholder="München, Bayern">
+          <label data-lang="de" class="active" for="fstandort">Projektstandort</label>
+          <label data-lang="en" for="fstandort">Project location</label>
+          <input type="text" id="fstandort" name="location" autocomplete="address-level2" placeholder="München, Bayern">
         </div>
         <div class="f-group">
-          <label data-lang="de" class="active">Nachricht</label>
-          <label data-lang="en">Message</label>
-          <textarea id="fmsg" name="message" placeholder="Beschreiben Sie kurz Ihr Projekt oder Ihre Anfrage …&#10;Describe your project or enquiry briefly …"></textarea>
+          <label data-lang="de" class="active" for="fservice">Gewünschte Leistung</label>
+          <label data-lang="en" for="fservice">Requested service</label>
+          <select id="fservice" name="service" class="is-placeholder">
+            <option value="">Bitte auswählen / Please select</option>
+            <option>BOS-Erforderlichkeitsmessung</option><option>BOS-Gebäudefunkmessung</option><option>BOS-Abnahmemessung</option><option>BOS-Objektfunk Planung</option><option>BOS-Wartung</option><option>HF-Messtechnik</option><option>PIM-Messung</option><option>DTF / Return Loss / VSWR</option><option>Mobilfunkmessungen</option><option>Projektunterstützung</option><option>Sonstiges / Other</option>
+          </select>
         </div>
-        <button class="form-submit" id="submitBtn" onclick="sendForm()">
+        <div class="f-group">
+          <label data-lang="de" class="active" for="fmsg">Nachricht *</label>
+          <label data-lang="en" for="fmsg">Message *</label>
+          <textarea id="fmsg" name="message" placeholder="Beschreiben Sie kurz Ihr Projekt oder Ihre Anfrage …&#10;Describe your project or enquiry briefly …" required></textarea>
+        </div>
+        <button class="form-submit" id="submitBtn" type="button" onclick="sendForm()" data-conversion="form-submit">
           <span data-lang="de" class="active">Anfrage senden</span>
           <span data-lang="en">Send enquiry</span>
         </button>
@@ -1294,17 +1268,9 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
 <!-- ══════════════════════════════════════
      FOOTER
 ══════════════════════════════════════ -->
-<footer>
-  <div>
-    <div class="footer-logo">AVTEL <span>Systems</span></div>
-    <div class="footer-copy">© 2026 Aleksei Shcherbakov · AVTEL Systems</div>
-  </div>
-  <div class="footer-links">
-    <a href="impressum.html" data-lang="de" class="active">Impressum</a>
-    <a href="impressum.html" data-lang="en">Legal notice</a>
-    <a href="policy.html" data-lang="de" class="active">Datenschutz</a>
-    <a href="policy.html" data-lang="en">Privacy policy</a>
-  </div>
+<footer class="site-footer">
+  <div><a class="footer-brand" href="./">AVTEL Systems</a><p class="footer-copy">© 2026 Aleksei Shcherbakov · AVTEL Systems</p></div>
+  <nav class="footer-nav" aria-label="Footer"><a href="impressum.html">Impressum</a><a href="policy.html">Datenschutz</a><a href="kontakt/">Kontakt</a></nav>
 </footer>
 
 <script>
@@ -1312,33 +1278,18 @@ Einsatzgebiet: Standort München · Bayern und deutschlandweit · kurzfristige V
 let currentLang = 'de';
 function setLang(l) {
   currentLang = l;
-  localStorage.setItem('avtel-lang', l);
   document.documentElement.lang = l;
   document.querySelectorAll('[data-lang]').forEach(el => {
     el.classList.toggle('active', el.dataset.lang === l);
     el.style.display = el.dataset.lang === l ? '' : 'none';
   });
-  const toggle = document.getElementById('langToggle');
-  if (toggle) {
-    toggle.textContent = l === 'de' ? 'EN' : 'DE';
-  }
-  const togglefull = document.getElementById('langToggleFull');
-  if (togglefull) {
-    togglefull.textContent = l === 'de' ? 'EN' : 'DE';
-  }
 }
-function toggleLang() {
-  setLang(currentLang === 'de' ? 'en' : 'de');
-}
-// init
-setLang(localStorage.getItem('avtel-lang') || 'de');
-
-/* ── MOBILE MENU ── */
-function toggleMenu(){
-  document.getElementById('navLinks').classList.toggle('open');
-}
-function closeMenu(){
-  document.getElementById('navLinks').classList.remove('open');
+setLang('de');
+const serviceSelect = document.getElementById('fservice');
+if (serviceSelect) {
+  const updateServicePlaceholder = () => serviceSelect.classList.toggle('is-placeholder', serviceSelect.value === '');
+  serviceSelect.addEventListener('change', updateServicePlaceholder);
+  updateServicePlaceholder();
 }
 
 /* ── FAQ ACCORDION ── */
@@ -1360,7 +1311,15 @@ document.querySelectorAll('.scroll-section').forEach(s => observer.observe(s));
 
 function sendForm() {
   const formError = document.getElementById("formError");
+  const submitButton = document.getElementById("submitBtn");
   formError.textContent = "";
+
+  const requiredFields = ["fname", "femail", "fmsg"].map(id => document.getElementById(id));
+  const invalidField = requiredFields.find(field => !field.checkValidity());
+  if (invalidField) {
+    invalidField.reportValidity();
+    return;
+  }
 
   const data = new FormData();
   data.append("name", document.getElementById("fname").value);
@@ -1368,17 +1327,16 @@ function sendForm() {
   data.append("email", document.getElementById("femail").value);
   data.append("phone", document.getElementById("ftel").value);
   data.append("location", document.getElementById("fstandort").value);
+  data.append("service", document.getElementById("fservice").value);
   data.append("message", document.getElementById("fmsg").value);
 
+  submitButton.disabled = true;
   fetch("send.php", {
     method: "POST",
     body: data
   })
     .then(async (res) => {
       const text = await res.text();   // <-- вот это важно
-      console.log("send.php response:", text);
-      console.log("HTTP status:", res.status);
-
       if (!res.ok) {
         throw new Error(`HTTP ${res.status}: ${text}`);
       }
@@ -1393,21 +1351,19 @@ function sendForm() {
       if (lastLine === "E-Mail gesendet!") {
         showSuccess();
       } else {
-        document.getElementById('formArea').style.display = 'none';
-        formError.textContent = text;
-        const s = document.getElementById('formError');
-        s.style.display = 'block';
-        setLang(currentLang);
-        console.info(text);
+        throw new Error(text || 'Unexpected response from the mail service.');
       }
     })
     .catch((err) => {
-      console.error(err);
-      document.getElementById('formArea').style.display = 'none';
-      document.getElementById("formError").innerText = "Error sending form";
-      const s = document.getElementById('formError');
+      console.error("Contact form submission failed:", err);
+      formError.textContent = currentLang === 'de'
+        ? "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie eine E-Mail."
+        : "The enquiry could not be sent. Please try again or send an email.";
+        const s = document.getElementById('formError');
         s.style.display = 'block';
-        setLang(currentLang);
+    })
+    .finally(() => {
+      submitButton.disabled = false;
     });
 }
 function showSuccess() {
@@ -1444,14 +1400,7 @@ window.addEventListener('load', () => {
   }
 });
 
-/* footer links show/hide sections */
-document.querySelectorAll('.footer-links a').forEach(a => {
-  a.addEventListener('click', e => {
-    const id = a.getAttribute('href').replace('#','');
-    const sec = document.getElementById(id);
-    if(sec){ e.preventDefault(); sec.style.display='block'; sec.scrollIntoView({behavior:'smooth'}); }
-  });
-});
 </script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
