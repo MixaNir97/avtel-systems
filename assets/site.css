@@ -182,6 +182,8 @@ h1, h2, h3 { line-height: 1.22; }
 }
 figure.content-card { margin: 0; }
 .reference-photo { position: relative; padding: 16px; }
+.maintenance-request-layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr); align-items: start; gap: 40px; }
+.maintenance-photo { width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
 .reference-photo img { display: block; width: 100%; aspect-ratio: 3 / 4; border-radius: calc(var(--r2) - 6px); object-fit: cover; }
 .reference-photo figcaption { position: absolute; right: 32px; bottom: 32px; left: 32px; padding: 12px 14px; border-radius: 8px; background: rgba(11,31,58,.82); color: rgba(255,255,255,.85); font-size: .8rem; line-height: 1.4; backdrop-filter: blur(4px); }
 .reference-photo figcaption strong { display: block; margin-bottom: 2px; color: #fff; font-size: .97rem; }
@@ -278,4 +280,7 @@ figure.content-card { margin: 0; }
   .page-hero { padding-top: 58px; padding-bottom: 58px; }
   .content-card { padding: 20px; }
   .reference-photo { padding: 14px; }
+}
+@media (max-width: 900px) {
+  .maintenance-request-layout { grid-template-columns: 1fr; }
 }
