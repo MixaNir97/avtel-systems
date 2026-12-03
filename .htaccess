@@ -1,0 +1,15 @@
+Options -MultiViews
+
+RewriteEngine On
+RewriteBase /
+
+# Force HTTPS and non-www domain
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.avtel-systems\.de$ [NC]
+RewriteRule ^ https://avtel-systems.de%{REQUEST_URI} [R=301,L]
+
+# Rewrite extensionless URLs to .html files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
